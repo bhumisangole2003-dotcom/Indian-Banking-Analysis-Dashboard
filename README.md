@@ -142,12 +142,3 @@ The Excel workbook contains the following sheets:
 4.  Use the slicers on the right side to filter the dashboard.
 5.  Explore the charts and KPI cards to understand the transaction data.
 
-## 👩‍💻 Author
-
-**Bhumi Sangole**
-
-Aspiring Data Analyst \| Excel \| Python \| SQL \| Power BI
-
-------------------------------------------------------------------------
-
-⭐ If you find this project useful, feel free to star the repository!
