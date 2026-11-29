@@ -30,13 +30,13 @@ and effective data analysis.
 
 The dashboard displays the following key performance indicators:
 
-  KPI                            Dashboard Value
-  ---------------------------- -----------------
-  Total Transactions                         500
-  Total Transaction Amount              ₹9.39 Cr
-  Average Transaction Amount             ₹1.88 L
-  Fraud Transactions                          13
-  Success Rate                             86.8%
+ | KPI | Dashboard Value |
+|-----|-----------------|
+| Total Transactions | 500 |
+| Total Transaction Amount | ₹9.39 Cr |
+| Average Transaction Amount | ₹1.88 L |
+| Fraud Transactions | 13 |
+| Success Rate | 86.8% |
 
 *These values represent the figures displayed in the dashboard
 screenshot.*
@@ -127,12 +127,12 @@ Based on the dashboard:
 
 The Excel workbook contains the following sheets:
 
-  Sheet         Purpose
-  ------------- ----------------------------------------
-  Data          Transaction data
-  Pivot Table   Summarized data for analysis
-  Dashboard     Interactive banking analysis dashboard
-  Detail1       Additional workbook details
+ | Sheet | Purpose |
+|-------|---------|
+| Data | Transaction data |
+| Pivot Table | Summarized data for analysis |
+| Dashboard | Interactive banking analysis dashboard |
+| Detail1 | Additional workbook details |
 
 ## 🚀 How to Explore the Project
 
