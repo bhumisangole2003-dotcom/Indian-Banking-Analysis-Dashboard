@@ -13,10 +13,6 @@ and effective data analysis.
 
 ![Indian Banking Analysis Dashboard](dashboard.png)
 
-> **Note:** Add your dashboard screenshot to the GitHub repository and
-> name it `dashboard.png`, or update the image path above to match your
-> screenshot filename.
-
 ## 🎯 Project Objectives
 
 -   Analyze overall banking transaction activity and transaction
